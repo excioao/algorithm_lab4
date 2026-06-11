@@ -1,0 +1,22 @@
+# Visual Studio build output
+x64/
+Win32/
+Debug/
+Release/
+.vs/
+
+# Compiled binaries
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.lastbuildstate
+*.idb
+*.ipdb
+*.iobj
+*.ipch
+
+# Temporary files
+*.tmp
+*.log
